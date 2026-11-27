@@ -1,6 +1,6 @@
 # SQL Data Validation Suite
 
-[![data-quality](https://github.com/3mmario/sql-data-validation/actions/workflows/data-quality.yml/badge.svg)](https://github.com/3mmario/sql-data-validation/actions/workflows/data-quality.yml)
+[![data-quality](https://github.com/ammaralkhatib-qa/sql-data-validation/actions/workflows/data-quality.yml/badge.svg)](https://github.com/ammaralkhatib-qa/sql-data-validation/actions/workflows/data-quality.yml)
 
 A suite of 19 SQL checks that validates a subscription-billing database for **integrity**, **reconciliation**, **business rules** and **data quality**. It is built around a fictional company, *Nova Telecom* (customers, plans, subscriptions, invoices, payments, usage), with a seed-data generator that can inject known defects. The test-suite proves each check catches exactly the defects it should, and nothing else.
 
